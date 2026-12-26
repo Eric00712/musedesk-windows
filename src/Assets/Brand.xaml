@@ -1,0 +1,55 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<DrawingImage x:Key="MuseDeskMark">
+  <DrawingImage.Drawing>
+    <DrawingGroup>
+      <GeometryDrawing>
+        <GeometryDrawing.Geometry>
+          <RectangleGeometry Rect="0,0,256,256" RadiusX="65" RadiusY="65"/>
+        </GeometryDrawing.Geometry>
+        <GeometryDrawing.Brush>
+          <LinearGradientBrush StartPoint="0.14,0" EndPoint="0.8,1">
+            <GradientStop Offset="0" Color="#10AB98"/>
+            <GradientStop Offset="0.53" Color="#08786F"/>
+            <GradientStop Offset="1" Color="#044B50"/>
+          </LinearGradientBrush>
+        </GeometryDrawing.Brush>
+      </GeometryDrawing>
+      <GeometryDrawing>
+        <GeometryDrawing.Geometry>
+          <RectangleGeometry Rect="2,2,252,252" RadiusX="63" RadiusY="63"/>
+        </GeometryDrawing.Geometry>
+        <GeometryDrawing.Pen>
+          <Pen Thickness="3">
+            <Pen.Brush>
+              <LinearGradientBrush StartPoint="0,0" EndPoint="0.2,1">
+                <GradientStop Offset="0" Color="#51E3FFF4"/>
+                <GradientStop Offset="0.6" Color="#00FFFFFF"/>
+                <GradientStop Offset="1" Color="#4501252D"/>
+              </LinearGradientBrush>
+            </Pen.Brush>
+          </Pen>
+        </GeometryDrawing.Pen>
+      </GeometryDrawing>
+      <GeometryDrawing Geometry="M 62,187 V 73 L 128,149 L 194,73 V 187">
+        <GeometryDrawing.Pen>
+          <Pen Brush="#23002F34" Thickness="33" StartLineCap="Round" EndLineCap="Round" LineJoin="Round"/>
+        </GeometryDrawing.Pen>
+      </GeometryDrawing>
+      <GeometryDrawing Geometry="M 62,184 V 70 L 128,146 L 194,70 V 184">
+        <GeometryDrawing.Pen>
+          <Pen Thickness="32" StartLineCap="Round" EndLineCap="Round" LineJoin="Round">
+            <Pen.Brush>
+              <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.35">
+                <GradientStop Offset="0" Color="#86F5D7"/>
+                <GradientStop Offset="0.43" Color="#C3FFEE"/>
+                <GradientStop Offset="0.61" Color="#FFFFFF"/>
+              </LinearGradientBrush>
+            </Pen.Brush>
+          </Pen>
+        </GeometryDrawing.Pen>
+      </GeometryDrawing>
+    </DrawingGroup>
+  </DrawingImage.Drawing>
+</DrawingImage>
+</ResourceDictionary>

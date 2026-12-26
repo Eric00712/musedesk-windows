@@ -1,0 +1,20 @@
+MuseDesk — local Windows adaptation of 叠号 (Multi-Agent Account Manager)
+Copyright 2026 ldjx7 (upstream portions)
+Apache License 2.0. See LICENSE.
+https://github.com/ldjx7/multi-agent-account-manager
+Upstream commit f06b40e028e9517d05b0f5421d0a078e90f18844 (0.9.15).
+
+Modified files and ports
+* src/Composer.js adapts the DOM helpers, message insertion and Muse selectors
+  from src-tauri/src/session_manager/webview_scripts.rs and src-tauri/src/site_adapters.rs.
+* src/WebPolicy.cs narrows the Muse provider list from src-tauri/src/providers.rs.
+* src/MainWindow.xaml.cs ports the broadcast flow from src/main.ts to WPF.
+* src/Quota.cs adapts the Muse subscription fields from src-tauri/src/protocol_muse.rs.
+* src/Reply.js uses adapted assistant selectors from webview_scripts.rs and
+  requires a per-message marker for automatic acceptance.
+The Windows host, local account storage, tests and user interface are new.
+Cloud sync, telemetry, remote control, native protocol clients, proxy, sponsorship,
+update and mobile components are excluded. No endorsement by ldjx7 or Meta.
+
+Microsoft.Web.WebView2 is a separate dependency. See WebView2-LICENSE.txt
+and WebView2-NOTICE.txt in the compiled distribution.

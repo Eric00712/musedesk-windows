@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <PublishTrimmed>false</PublishTrimmed>
+    <Product>MuseDesk 本地工作台</Product>
+    <ApplicationIcon>Assets\MuseDesk.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+  </PropertyGroup>
+  <!-- Tests build the app before publish. Keep local PDB paths out of both Release outputs. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\MuseDesk.ico" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="[1.0.4443.33]" GeneratePathProperty="true" />
+    <InternalsVisibleTo Include="MuseDesk.Tests" />
+    <None Include="$(PkgMicrosoft_Web_WebView2)/LICENSE.txt" Link="WebView2-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(PkgMicrosoft_Web_WebView2)/NOTICE.txt" Link="WebView2-NOTICE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="Composer.js;Quota.js;Reply.js" />
+    <None Include="../LICENSE;../NOTICE;../README.md;../PRIVACY.md;../SECURITY.md;../CHANGELOG.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../docs/guide.md" Link="docs/guide.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../docs/images/musedesk.png;../docs/images/group-chat.png" Link="docs/images/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
